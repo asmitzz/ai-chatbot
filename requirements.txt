@@ -1,0 +1,10 @@
+requests
+fastapi
+uvicorn
+pydantic
+requests
+python-dotenv
+langchain
+langchain-openai
+langchain-community
+langgraph
